@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CampusResell | Profile</title>
+
+    <link rel="stylesheet" href="css/profile.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar">
+
+        <div class="profile-box">
+
+            <img src="images/users/sumanth.jpg" alt="User">
+
+            <h2 id="username">Sumanth Siliveru</h2>
+
+            <p id="usercollege">IARE Hyderabad</p>
+
+        </div>
+
+        <ul>
+
+            <li class="active">
+
+                <i class="fa-solid fa-house"></i>
+
+                Dashboard
+
+            </li>
+
+            <li onclick="window.location='products.html'">
+
+                <i class="fa-solid fa-store"></i>
+
+                Browse Products
+
+            </li>
+
+            <li onclick="window.location='sell.html'">
+
+                <i class="fa-solid fa-plus"></i>
+
+                Sell Item
+
+            </li>
+
+            <li onclick="window.location='wishlist.html'">
+
+                <i class="fa-solid fa-heart"></i>
+
+                Wishlist
+
+            </li>
+
+            <li onclick="logout()">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                Logout
+
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- ================= MAIN ================= -->
+
+    <main>
+
+        <section class="welcome">
+
+            <h1>
+
+                Welcome,
+
+                <span id="welcomeName">
+
+                    Sumanth
+
+                </span>
+
+                👋
+
+            </h1>
+
+            <p>
+
+                Manage your CampusResell account from here.
+
+            </p>
+
+        </section>
+
+        <!-- ================= STATS ================= -->
+
+        <section class="stats">
+
+            <div class="card">
+
+                <i class="fa-solid fa-box"></i>
+
+                <h2>4</h2>
+
+                <p>Listings</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-heart"></i>
+
+                <h2>5</h2>
+
+                <p>Wishlist</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <h2>3</h2>
+
+                <p>Purchases</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-indian-rupee-sign"></i>
+
+                <h2>₹8,337</h2>
+
+                <p>Earnings</p>
+
+            </div>
+
+        </section>
+
+        <!-- ================= QUICK ACTIONS ================= -->
+
+        <section class="quick-actions">
+
+            <h2>Quick Actions</h2>
+
+            <div class="actions">
+
+                <a href="products.html">
+
+                    <i class="fa-solid fa-store"></i>
+
+                    Browse Products
+
+                </a>
+
+                <a href="sell.html">
+
+                    <i class="fa-solid fa-plus"></i>
+
+                    Sell Item
+
+                </a>
+
+                <a href="wishlist.html">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    Wishlist
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- ================= MY LISTINGS ================= -->
+
+        <section class="listing-section">
+
+            <h2>My Listings</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Product</th>
+
+                        <th>Price</th>
+
+                        <th>Status</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>Engineering Mechanics Book</td>
+
+                        <td>₹250</td>
+
+                        <td>
+
+                            <span class="available">
+
+                                Available
+
+                            </span>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Study Chair</td>
+
+                        <td>₹1200</td>
+
+                        <td>
+
+                            <span class="sold">
+
+                                Sold
+
+                            </span>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Wildcraft Backpack</td>
+
+                        <td>₹700</td>
+
+                        <td>
+
+                            <span class="available">
+
+                                Available
+
+                            </span>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Boat Airdopes</td>
+
+                        <td>₹899</td>
+
+                        <td>
+
+                            <span class="available">
+
+                                Available
+
+                            </span>
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="js/profile.js"></script>
+
+</body>
+
+</html>

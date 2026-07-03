@@ -1,0 +1,330 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+header{
+    background:#071A52;
+}
+
+.navbar{
+    width:90%;
+    height:80px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:50px;
+    height:50px;
+}
+
+.logo h2{
+    color:#fff;
+}
+
+.logo span{
+    color:#FDB813;
+}
+
+.logo p{
+    color:#ddd;
+    font-size:12px;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+.nav-links a{
+    color:#fff;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active{
+    color:#FDB813;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.wishlist-header{
+
+    text-align:center;
+
+    padding:60px 20px;
+
+}
+
+.wishlist-header h1{
+
+    color:#071A52;
+
+    font-size:42px;
+
+}
+
+.wishlist-header i{
+
+    color:#f44336;
+
+    margin-right:10px;
+
+}
+
+.wishlist-header p{
+
+    margin-top:15px;
+
+    color:#666;
+
+}
+
+/* ===========================
+   PRODUCTS
+=========================== */
+
+.wishlist-section{
+
+    width:90%;
+
+    margin:40px auto;
+
+}
+
+.wishlist-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+.card{
+
+    background:white;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.card img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+}
+
+.card-content{
+
+    padding:20px;
+
+}
+
+.card-content h3{
+
+    color:#071A52;
+
+    margin-bottom:10px;
+
+}
+
+.price{
+
+    color:#ff9800;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+}
+
+.college{
+
+    margin-top:10px;
+
+    color:#666;
+
+}
+
+.remove-btn{
+
+    width:100%;
+
+    margin-top:20px;
+
+    border:none;
+
+    background:#f44336;
+
+    color:white;
+
+    padding:12px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.remove-btn:hover{
+
+    background:#d32f2f;
+
+}
+
+/* ===========================
+   EMPTY
+=========================== */
+
+.empty{
+
+    text-align:center;
+
+    background:white;
+
+    padding:60px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.empty i{
+
+    font-size:70px;
+
+    color:#f44336;
+
+}
+
+.empty h2{
+
+    margin-top:20px;
+
+    color:#071A52;
+
+}
+
+.empty p{
+
+    color:#666;
+
+    margin-top:10px;
+
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+
+    margin-top:60px;
+
+    background:#071A52;
+
+    color:white;
+
+    text-align:center;
+
+    padding:40px;
+
+}
+
+footer h2{
+
+    color:#FDB813;
+
+    margin-bottom:10px;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:1100px){
+
+.wishlist-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.navbar{
+
+flex-direction:column;
+
+height:auto;
+
+padding:20px;
+
+}
+
+.nav-links{
+
+margin-top:15px;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+}
+
+.wishlist-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}

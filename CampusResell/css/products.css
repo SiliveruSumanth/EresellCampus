@@ -1,0 +1,373 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+header{
+    background:#071A52;
+}
+
+.navbar{
+
+    width:90%;
+    margin:auto;
+
+    height:80px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+
+.logo{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+}
+
+.logo img{
+
+    width:50px;
+    height:50px;
+
+}
+
+.logo h2{
+
+    color:white;
+
+}
+
+.logo span{
+
+    color:#FDB813;
+
+}
+
+.logo p{
+
+    color:#ddd;
+
+    font-size:12px;
+
+}
+
+.nav-links{
+
+    display:flex;
+    list-style:none;
+    gap:30px;
+
+}
+
+.nav-links a{
+
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+
+}
+
+.nav-links a:hover,
+.active{
+
+    color:#FDB813;
+
+}
+
+/* ===========================
+   BANNER
+=========================== */
+
+.banner{
+
+    background:linear-gradient(135deg,#071A52,#103d9c);
+
+    color:white;
+
+    padding:60px;
+
+    text-align:center;
+
+}
+
+.banner h1{
+
+    font-size:45px;
+
+}
+
+.banner p{
+
+    margin-top:15px;
+
+    font-size:18px;
+
+}
+
+/* ===========================
+   SEARCH
+=========================== */
+
+.search-section{
+
+    width:90%;
+    margin:40px auto;
+
+}
+
+.search-section input{
+
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:17px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+    outline:none;
+
+}
+
+/* ===========================
+   PRODUCTS
+=========================== */
+
+.products{
+
+    width:90%;
+    margin:40px auto;
+
+}
+
+.product-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+.card{
+
+    background:white;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+    cursor:pointer;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+
+}
+
+.card img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+}
+
+.card-content{
+
+    padding:20px;
+
+}
+
+.card h3{
+
+    color:#071A52;
+
+    margin-bottom:10px;
+
+    font-size:20px;
+
+}
+
+.price{
+
+    color:#ff9800;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+}
+
+.college{
+
+    color:#666;
+
+    margin:10px 0;
+
+}
+
+.buttons{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-top:15px;
+
+}
+
+.buttons button{
+
+    border:none;
+
+    cursor:pointer;
+
+    padding:10px 15px;
+
+    border-radius:8px;
+
+    transition:.3s;
+
+}
+
+.view{
+
+    background:#071A52;
+
+    color:white;
+
+}
+
+.view:hover{
+
+    background:#0b2d8a;
+
+}
+
+.wish{
+
+    background:#FDB813;
+
+    color:#071A52;
+
+}
+
+.wish:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+
+    margin-top:60px;
+
+    background:#071A52;
+
+    color:white;
+
+    text-align:center;
+
+    padding:35px;
+
+}
+
+footer h2{
+
+    color:#FDB813;
+
+    margin-bottom:10px;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:1200px){
+
+.product-grid{
+
+grid-template-columns:repeat(3,1fr);
+
+}
+
+}
+
+@media(max-width:900px){
+
+.navbar{
+
+flex-direction:column;
+
+height:auto;
+
+padding:20px;
+
+}
+
+.product-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:600px){
+
+.product-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.banner{
+
+padding:40px 20px;
+
+}
+
+.banner h1{
+
+font-size:34px;
+
+}
+
+}
